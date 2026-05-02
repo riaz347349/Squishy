@@ -317,6 +317,148 @@
       height: 5px;
     }
 
+    /* ── Needoh section ── */
+    .needoh-section {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 32px 80px;
+    }
+    .needoh-intro {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      background: rgba(255,255,255,0.05);
+      border: 2px solid rgba(255,123,28,0.3);
+      border-radius: 28px;
+      padding: 36px 40px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+    }
+    .needoh-logo-area { text-align: center; flex-shrink: 0; }
+    .needoh-badge {
+      font-family: 'Fredoka One', cursive;
+      font-size: 2.8rem;
+      background: linear-gradient(135deg, var(--orange), var(--yellow));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 0 20px rgba(255,123,28,0.5));
+    }
+    .needoh-tagline {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: rgba(255,255,255,0.6);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+    .needoh-desc {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.8);
+      flex: 1;
+      min-width: 260px;
+    }
+    .needoh-types-title {
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.8rem;
+      color: var(--orange);
+      margin-bottom: 24px;
+    }
+    .needoh-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+      margin-bottom: 52px;
+    }
+    .needoh-card {
+      background: rgba(255,255,255,0.05);
+      border: 2px solid rgba(255,255,255,0.08);
+      border-top: 3px solid var(--nc);
+      border-radius: 22px;
+      padding: 24px;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .needoh-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 48px rgba(0,0,0,0.4);
+      border-color: var(--nc);
+    }
+    .nc-emoji { font-size: 2.8rem; margin-bottom: 12px; }
+    .nc-name {
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.35rem;
+      color: var(--nc);
+      margin-bottom: 8px;
+    }
+    .nc-desc {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+    .nc-size {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: rgba(255,255,255,0.5);
+    }
+    .needoh-where-title {
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.8rem;
+      color: var(--cyan);
+      margin-bottom: 24px;
+    }
+    .needoh-stores {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+    .store-card {
+      background: rgba(255,255,255,0.05);
+      border: 2px solid rgba(255,255,255,0.08);
+      border-left: 4px solid var(--sc);
+      border-radius: 18px;
+      padding: 22px;
+      transition: transform 0.25s;
+    }
+    .store-card:hover { transform: translateY(-4px); border-color: var(--sc); }
+    .store-icon { font-size: 2rem; margin-bottom: 8px; }
+    .store-name {
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.25rem;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .store-info {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+    .store-url {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--sc);
+      letter-spacing: 0.5px;
+    }
+    .needoh-tip-box {
+      background: rgba(255,123,28,0.12);
+      border: 1px solid rgba(255,123,28,0.35);
+      border-radius: 18px;
+      padding: 20px 24px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.85);
+    }
+    @media (max-width: 600px) {
+      .needoh-intro { padding: 24px 20px; }
+      .needoh-section { padding: 0 16px 60px; }
+    }
+
     /* ── Safety section ── */
     .safety-section {
       max-width: 900px;
@@ -779,6 +921,127 @@
 
   </div><!-- /cards-grid -->
 
+  <!-- ══ NEEDOH SECTION ══ -->
+  <h2 class="section-title" style="background:linear-gradient(90deg,var(--orange),var(--pink));-webkit-background-clip:text;background-clip:text">⭐ Spotlight: Needoh Squishies</h2>
+  <p class="section-sub">The most satisfying squishies you can buy — and they're huge in the UK right now!</p>
+
+  <div class="needoh-section">
+
+    <div class="needoh-intro">
+      <div class="needoh-logo-area">
+        <div class="needoh-badge">NEEDOH</div>
+        <p class="needoh-tagline">The Groovy Glob!</p>
+      </div>
+      <p class="needoh-desc">
+        Needoh squishies are made from a special stretchy, squishy material that feels totally unlike anything else.
+        They're super satisfying to squeeze, stretch, and smoosh — they always spring back to their original shape!
+        Kids all over the UK are obsessed with them, and it's easy to see why. 🧡
+      </p>
+    </div>
+
+    <div class="needoh-types-title">✨ Popular Needoh Types</div>
+    <div class="needoh-grid">
+
+      <div class="needoh-card" style="--nc:var(--pink)">
+        <div class="nc-emoji">🔮</div>
+        <div class="nc-name">The Original Needoh</div>
+        <div class="nc-desc">The classic groovy glob! Comes in loads of bright colours. Stretch it, squish it, and watch it return to a perfect ball. Great for stress relief!</div>
+        <div class="nc-size">🏷️ ~£8–10 &nbsp;|&nbsp; Ages 3+</div>
+      </div>
+
+      <div class="needoh-card" style="--nc:var(--cyan)">
+        <div class="nc-emoji">🐸</div>
+        <div class="nc-name">Needoh Frog</div>
+        <div class="nc-desc">A super-cute frog-shaped Needoh! Squeeze it and its little face scrunches up. One of the most popular novelty shapes in the range.</div>
+        <div class="nc-size">🏷️ ~£10–12 &nbsp;|&nbsp; Ages 3+</div>
+      </div>
+
+      <div class="needoh-card" style="--nc:var(--lime)">
+        <div class="nc-emoji">🌵</div>
+        <div class="nc-name">Needoh Cactus</div>
+        <div class="nc-desc">A squishy cactus that won't poke you! The bumpy texture makes it even more satisfying to squish. Looks great on a shelf too.</div>
+        <div class="nc-size">🏷️ ~£10–12 &nbsp;|&nbsp; Ages 3+</div>
+      </div>
+
+      <div class="needoh-card" style="--nc:var(--purple)">
+        <div class="nc-emoji">🍄</div>
+        <div class="nc-name">Needoh Mushroom</div>
+        <div class="nc-desc">A trendy mushroom-shaped Needoh that's been all over social media! Comes in pastel and neon colours. A collector's favourite.</div>
+        <div class="nc-size">🏷️ ~£10–12 &nbsp;|&nbsp; Ages 3+</div>
+      </div>
+
+      <div class="needoh-card" style="--nc:var(--orange)">
+        <div class="nc-emoji">🐙</div>
+        <div class="nc-name">Needoh Octopus</div>
+        <div class="nc-desc">Eight little tentacles to stretch and squish! The Octopus Needoh is one of the chunkiest and most satisfying in the whole range.</div>
+        <div class="nc-size">🏷️ ~£12–14 &nbsp;|&nbsp; Ages 3+</div>
+      </div>
+
+      <div class="needoh-card" style="--nc:var(--yellow)">
+        <div class="nc-emoji">🌸</div>
+        <div class="nc-name">Micro Needoh Pack</div>
+        <div class="nc-desc">Tiny Needoh balls you can collect! They come in bags of 3 or more and are perfect for swapping with friends at school.</div>
+        <div class="nc-size">🏷️ ~£6–8 &nbsp;|&nbsp; Ages 3+</div>
+      </div>
+
+    </div>
+
+    <div class="needoh-where">
+      <div class="needoh-where-title">🇬🇧 Where to Find Needoh in the UK</div>
+      <div class="needoh-stores">
+
+        <div class="store-card" style="--sc:#e31837">
+          <div class="store-icon">🏪</div>
+          <div class="store-name">Smyths Toys</div>
+          <div class="store-info">Big range of Needoh in store and online. Often has multi-packs and exclusive colours. One of the best places to browse the full collection!</div>
+          <div class="store-url">smythstoys.com</div>
+        </div>
+
+        <div class="store-card" style="--sc:#f7981d">
+          <div class="store-icon">🛒</div>
+          <div class="store-name">Amazon UK</div>
+          <div class="store-info">Huge selection including rare shapes. Great for comparing prices and reading reviews. Check for Prime delivery to get them fast!</div>
+          <div class="store-url">amazon.co.uk</div>
+        </div>
+
+        <div class="store-card" style="--sc:#e60012">
+          <div class="store-icon">🎠</div>
+          <div class="store-name">The Entertainer</div>
+          <div class="store-info">A brilliant UK toy shop with Needoh stocked in most stores and online. Great for gift wrapping and collecting loyalty points!</div>
+          <div class="store-url">thetoyshop.com</div>
+        </div>
+
+        <div class="store-card" style="--sc:#0057a8">
+          <div class="store-icon">🏬</div>
+          <div class="store-name">Argos</div>
+          <div class="store-info">Check online and collect in-store same day! Argos often has Needoh at competitive prices and you can reserve them online first.</div>
+          <div class="store-url">argos.co.uk</div>
+        </div>
+
+        <div class="store-card" style="--sc:#00a650">
+          <div class="store-icon">🌐</div>
+          <div class="store-name">Flying Tiger / Tiger</div>
+          <div class="store-info">The quirky Scandinavian shop sometimes stocks Needoh-style squishies at brilliant prices. Worth a look next time you're in town!</div>
+          <div class="store-url">flyingtiger.com</div>
+        </div>
+
+        <div class="store-card" style="--sc:#bf5fff">
+          <div class="store-icon">📦</div>
+          <div class="store-name">Not on the High Street</div>
+          <div class="store-info">Find unique and personalised squishy gifts including Needoh. Great for birthdays and special occasions with lovely gift packaging.</div>
+          <div class="store-url">notonthehighstreet.com</div>
+        </div>
+
+      </div>
+
+      <div class="needoh-tip-box">
+        <span style="font-size:1.4rem">💰</span>
+        <span><strong>Money Saving Tip:</strong> Check charity shops and school fairs for second-hand Needoh squishies — they last forever and can often be picked up for just £1–2! Also look out for multi-packs which work out much cheaper per squishy.</span>
+      </div>
+    </div>
+
+  </div>
+
   <!-- ══ SAFETY ══ -->
   <div class="safety-section">
     <div class="safety-box">
@@ -818,6 +1081,9 @@
     <p style="font-family:'Fredoka One',cursive;font-size:1.6rem;margin-bottom:8px;background:linear-gradient(90deg,var(--pink),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">GoSquishy!</p>
     <p>Made with <span>♥</span> for squishy-loving kids everywhere &nbsp;·&nbsp; Ages 5–12</p>
     <p style="margin-top:8px">Always make squishies with a grown-up nearby 🌟</p>
+    <p style="margin-top:20px;font-family:'Fredoka One',cursive;font-size:1.05rem;background:linear-gradient(90deg,var(--yellow),var(--pink),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">
+      By Alyaanah, Muhammed &amp; Nuaimah 🌟
+    </p>
   </footer>
 
 </div><!-- /wrapper -->
@@ -1004,7 +1270,7 @@
     doc.setTextColor(255, 255, 255);
     doc.setFontSize(11);
     doc.setFont('helvetica', 'bold');
-    doc.text('GoSquishy!  •  gosquishy.com', margin, 12);
+    doc.text('GoSquishy!  •  gosquishy.co.uk', margin, 12);
 
     /* Card title */
     doc.setFontSize(26);
